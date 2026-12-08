@@ -51,7 +51,7 @@ class MeteoJob {
         // [RENDER] MongoDB Atlas: funziona sia in locale che su Render
         // (su Render assicurati di aver whitelistato 0.0.0.0/0 in Atlas)
         self.mongoClient_atlas = check new ({
-            connection: "mongodb+srv://massimo:massimogaia@cluster0.pykspvk.mongodb.net/"
+            connection: "mongodb+srv://marco:massimogaia@cluster0.pykspvk.mongodb.net/"
         });
 
         // [LOCALE] MongoDB locale: NON funziona su Render (localhost non esiste nel container)
